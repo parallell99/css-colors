@@ -1,1 +1,22 @@
 /* Start coding here */
+
+body{
+    background-image:linear-gradient(50deg,hsl(0, 100%, 70%),hsl(240, 100%, 70%)) ;
+    margin: 0;
+    padding: 0  ;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    align-content: center;
+    text-align: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+.container{
+    width: 500px;
+    height: 300px;
+   background-color:  hsla(0, 50%, 100%, 0.5);
+}
